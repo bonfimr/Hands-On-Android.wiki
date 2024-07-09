@@ -1,3 +1,6 @@
+
+***
+
 ## 1.2 - Encontre o codigo fonte da tela de configurações de desbloqueio
 
    ### - Encontre o arquivo strings.xml que define a string "Choose a new screen lock"
@@ -18,3 +21,9 @@
      Em seguida, também escolhemos o arquivo de referência que vamos utilizar.
 
 <a href="https://ibb.co/d7hM1XM"><img src="https://i.ibb.co/mSxT1dT/1-2-imagem2handson.png" alt="1-2-imagem2handson" border="0"></a>
+
+# Alunos Responsáveis: 
+* Crislan Cruz
+* Thaiane Jesus
+
+***
